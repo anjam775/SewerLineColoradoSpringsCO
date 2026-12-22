@@ -10,11 +10,11 @@ Data: Semrush US database, Dec 22 2026. Payouts: Helpful-tortoise 775 MCP, top p
 |---|---|---|---|
 | / | sewer line repair colorado springs (210 / 11) | ~700 | 1 ✅ |
 | /services/ | sewer services colorado springs (to validate) | - | 2 |
-| /services/sewer-camera-inspection/ | sewer scope colorado springs (110 / 9) | ~800 | 2 |
-| /services/sewer-line-replacement/ | sewer line replacement colorado springs (140 / 4) | ~370 | 2 |
-| /services/trenchless-sewer-repair/ | trenchless sewer repair colorado springs (50 / n/a) | ~250 | 2 |
-| /services/water-line-replacement/ | water line replacement colorado springs co (70 / 6) | ~170 | 2 |
-| /services/water-line-repair/ | water line repair colorado springs co (70 / n/a) | ~130 | 2 |
+| /services/sewer-camera-inspection/ | sewer scope colorado springs (110 / 9) | ~800 | 2 ✅ |
+| /services/sewer-line-replacement/ | sewer line replacement colorado springs (140 / 4) | ~370 | 2 ✅ |
+| /services/trenchless-sewer-repair/ | trenchless sewer repair colorado springs (50 / n/a) | ~250 | 2 ✅ |
+| /services/water-line-replacement/ | water line replacement colorado springs co (70 / 6) | ~170 | 2 ✅ |
+| /services/water-line-repair/ | water line repair colorado springs co (70 / n/a) | ~130 | 2 ✅ |
 | /services/sewer-line-cleaning/ | sewer line cleaning colorado springs (110 / 16) | ~410 | 3 |
 | /services/sewer-leak-detection/ | sewer line leak detection colorado springs co (90 / 5) | ~90 | 3 |
 | /services/collapsed-sewer-line/ | collapsed sewer line colorado springs (40 / 0) | ~40 | 3 |
@@ -42,11 +42,26 @@ Fountain · Security-Widefield · Manitou Springs · Monument · Woodland Park. 
 | joefreiexcavating.com/sewerline | ~500 | Permits, deadlines, method comparison, water line rules |
 | mrrooter.com Colorado Springs trenchless | ~350-400 | Ownership, local soil and pipe age, backup steps |
 
+### Build 2 service pages
+| Page | Words (est.) | Seen ranking for |
+|---|---|---|
+| apexunderground.com Colorado Springs sewer repair | ~1,650 | Water line repair |
+| trictools.com Denver and Colorado Springs | ~900 | No-dig sewer repair |
+| bullseyeplumbing.com sewer repair and excavation | ~575 | Sewer line replacement |
+| saintjosephplumbing.com water line repair | ~325 | Water line repair and replacement |
+| leosdrains.com sewer scope | ~250 | Sewer scope (#1) |
+
+Longer than the 1,000-1,500 target because the strongest competitor runs about 1,650.
+
 ## 6. Local facts and sources
 | Fact | Source |
 |---|---|
 | Owner is responsible for the private sewer line and the tap; water line from the curb stop | Colorado Springs Utilities |
-| Water leak: 45 days (1 inch or smaller), 72 hours (larger) | City Code 12.4.408, via Colorado Springs Utilities |
+| Water leak: report within 24 hours; repair in 45 days (1 inch or smaller) or 72 hours (larger); Utilities inspects before use | City Code 12.4.409 (the Utilities page cites 12.4.408) |
+| Only Utilities operates curb stops | City Code 12.4.409 |
+| Sewer line: 4 or 6 in.; slope 1.04% Sch 40, 2.08% SDR 35; two-way cleanout 2 ft out; 15 ft from trees; 5 ft from water line | Utilities Wastewater Standards 2026, Section 2.6 |
+| Water line: Type K copper or HDPE DR 9; 6-7 ft deep; few joints | Utilities Water Standards **2023**, Section 2.7 (check for a newer edition) |
+| Service line material by era (galvanized 3% of services, pre-1970) | Utilities lead and copper program |
 | Utilities replaces curb stop to main if the owner replaces a galvanized line | Colorado Springs Utilities |
 | Utilities permit and inspection before sewer line repair | City Code 12.5.410 |
 | Excavation permit for right-of-way work | City of Colorado Springs |

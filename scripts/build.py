@@ -39,6 +39,7 @@ SITE = {
 # so no link ever points at a missing page.
 NAV = [
     ("/", "Home"),
+    ("/services/", "Services"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -137,6 +138,7 @@ def glossary_link(html, limit=4):
         parts[i] = part
     return "".join(parts)
 FOOTER_LINKS = [
+    ("/services/", "Services"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
