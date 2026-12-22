@@ -40,6 +40,7 @@ SITE = {
 NAV = [
     ("/", "Home"),
     ("/services/", "Services"),
+    ("/locations/", "Locations"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -58,11 +59,11 @@ SERVICES = [
 ]
 # Location pages: (slug, label, short description). Linked when built.
 LOCATIONS = [
-    ("fountain", "Fountain", ""),
-    ("security-widefield", "Security-Widefield", ""),
-    ("manitou-springs", "Manitou Springs", ""),
-    ("monument", "Monument", ""),
-    ("woodland-park", "Woodland Park", ""),
+    ("fountain", "Fountain", "80817. Separate Sanitation District, city water for many homes, and a leak credit process."),
+    ("security-widefield", "Security-Widefield", "80911 and 80925. Two districts, 1950s streets and advice to clean your line every year."),
+    ("manitou-springs", "Manitou Springs", "80829. Some of the oldest pipe in the region, on steep lots with little room to dig."),
+    ("monument", "Monument", "80132. Three sewer districts, split mainly by Interstate 25, and a colder climate."),
+    ("woodland-park", "Woodland Park", "80863. Deep frost, rock and city standards written for mountain winters."),
 ]
 BUILT = set()  # filled in main() with every built path
 POSTS = []     # list of post meta dicts, filled in main()
@@ -139,6 +140,7 @@ def glossary_link(html, limit=4):
     return "".join(parts)
 FOOTER_LINKS = [
     ("/services/", "Services"),
+    ("/locations/", "Locations"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -277,7 +279,7 @@ def footer():
     return f'''<section class="call-band" aria-label="Call {SITE['brand']}">
   <div class="wrap band-row">
     <div><h2 class="band-title">Sewer or water line trouble?</h2>
-    <p>Call to be connected with an independent local sewer and water line provider in Colorado Springs.</p></div>
+    <p>Call to be connected with an independent local sewer and water line provider in the Colorado Springs area.</p></div>
     {call_button("btn btn-light")}
   </div>
 </section>
@@ -395,7 +397,7 @@ def render(meta, body):
             "url": url,
             "provider": {"@id": d + "/#business"},
             "areaServed": {k: v for k, v in {"@type": pl.get("type", "Place"), "name": pl["name"], "sameAs": pl.get("sameAs"),
-                           "containedInPlace": {"@type": "AdministrativeArea", "name": SITE["county"]}}.items() if v},
+                           "containedInPlace": {"@type": "AdministrativeArea", "name": pl.get("county", SITE["county"])}}.items() if v},
             "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint", "telephone": SITE["phone_tel"], "contactType": "customer service"}},
         })
     if meta.get("sources"):

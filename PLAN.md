@@ -28,8 +28,16 @@ Low or missing volume still counts as real demand.
 - Replacement page: open-trench. Trenchless page: lining and bursting.
 - Sewage cleanup stays on the separate Springs Dry Pros water damage site. General drain cleaning is not targeted.
 
-## 3. Locations (Build 4)
-Fountain · Security-Widefield · Manitou Springs · Monument · Woodland Park. All show an $81.90 top payout. Check each town's own water and sanitation district rules before writing.
+## 3. Locations (Build 4 ✅)
+| Page | ZIP | Water | Sewer | Key local fact |
+|---|---|---|---|---|
+| /locations/fountain/ | 80817 | City of Fountain Utilities (some homes: nearby districts) | Fountain Sanitation District | Up to $1,500 cleanup help after a mainline backup; claims denied unless negligent |
+| /locations/security-widefield/ | 80911, 80925 | Security or Widefield district | Same | Widefield advises yearly line cleaning |
+| /locations/manitou-springs/ | 80829 | City | City | Owner has the water line from the curb stop (Code 13.08.130); sewer split not confirmed |
+| /locations/monument/ | 80132 | Town, Triview or Woodmoor | Monument Sanitation, Triview or Woodmoor | Split mainly by I-25 |
+| /locations/woodland-park/ | 80863 | City | City | Owner has the full sewer line and connection (13.36.040); Teller County |
+
+All show an $81.90 top payout in the 775 MCP. Sources are listed on each page.
 
 ## 4. Guides (Build 5)
 1. Who pays for a sewer or water line in Colorado Springs?

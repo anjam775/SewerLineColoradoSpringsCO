@@ -1,6 +1,6 @@
 # STATUS: Springs Line Pros (sewerlinerepaircoloradosprings.us)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 3 complete · **Repo:** github.com/anjam775/SewerLineColoradoSpringsCO
+**Last updated:** 2026-12-22 · **Current build:** Build 4 complete · **Repo:** github.com/anjam775/SewerLineColoradoSpringsCO
 
 Updated after every step and build. Every step is also logged in `RECORD_REGISTER.md`.
 
@@ -29,30 +29,29 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 | 1 | Home, trust and legal pages, build system, records | Done 2026-12-22 |
 | 2 | Services hub + 5 service pages | Done 2026-12-22 |
 | 3 | 4 more service pages | Done 2026-12-22 |
-| 4 | Locations hub + 5 location pages | **Next** |
-| 5 | Blog hub + 3 guides, glossary | Planned |
+| 4 | Locations hub + 5 location pages | Done 2026-12-22 |
+| 5 | Blog hub + 3 guides, glossary | **Next** |
 | 6 | Launch | Planned |
 
-## Previous step: Build 2 (done)
-- Services hub, sewer scope, sewer line replacement, trenchless repair, water line repair, water line replacement
+## Previous step: Build 3 (done)
+- Sewer line cleaning, sewer leak detection, collapsed sewer line, emergency sewer backup. All 9 service pages built
 
-## Current step: Build 3 (done)
-- 4 service pages: sewer line cleaning (1,555 words), sewer leak detection (1,582), collapsed sewer line (about 1,590), emergency sewer backup (1,592). Counts include FAQ and sources
-- All 9 planned service pages are now live in the repo and linked from the home page and services hub
-- Phone fix for the whole site: tables now fit a 360 px screen with no hidden columns
-- Audit: 0 issues on 19 pages. No console errors or sideways page scroll at 360, 768 and 1280 px
+## Current step: Build 4 (done)
+- Locations hub `/locations/`, "Locations" added to the menu and footer
+- 5 town pages: Fountain, Security-Widefield, Manitou Springs, Monument, Woodland Park (about 1,170 to 1,290 words each, FAQ and sources included)
+- Each page names the town's own water and sewer providers. Colorado Springs rules are not applied outside the city
+- Uniqueness: 80 to 82 percent against the other town pages (target 60 or more)
+- Colorado Springs leak rule re-checked on the live city code: Section 12.4.409 is correct
+- Audit: 0 issues on 25 pages. No console errors or sideways page scroll at 360, 768 and 1280 px
 
-## Next step: Build 4 (locations hub + 5 location pages)
-1. For each town, find the water and sanitation provider, who owns which part of the line, permits and leak deadlines
-2. Locations hub `/locations/` and "Locations" in the menu
-3. Fountain
-4. Security-Widefield
-5. Manitou Springs
-6. Monument
-7. Woodland Park
+## Next step: Build 5 (blog hub, 3 guides, glossary)
+1. Blog hub `/blog/` and "Guides" in the menu
+2. Who pays for a sewer or water line in Colorado Springs?
+3. The 45-day water leak repair notice explained
+4. Should you get a sewer scope before buying an older home?
+5. Glossary with 50+ terms, linked from service and location pages
 
 ## Coming after that
-- Build 5: blog hub, 3 guides, glossary
 - Build 6: launch (domain, phone, Cloudflare, Resend, Search Console, Bing, analytics)
 
 ## Needed from the owner
@@ -60,6 +59,11 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 - [ ] LeadSmart: are sewer and water line calls accepted in 809xx ZIPs, what is the payout and qualifying call length, and do sewer scope and cleaning calls count?
 - [ ] LeadSmart tracking number
 - [ ] Resend API key and the inbox for form leads
+
+## To recheck before launch
+- [ ] Call or email each town's provider to confirm sewer permit and ownership rules, above all Manitou Springs (sewer side not found online) and Triview
+- [ ] Utilities water standards: look for an edition newer than 2023
+- [ ] Woodland Park engineering specifications: confirm the 2011 edition is still current
 
 ## Parked until real data exists
 Business email · social profiles · owner bio · job photos and case studies · reviews · price ranges (until LeadSmart reviews the site)
