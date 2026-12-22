@@ -39,10 +39,15 @@ Low or missing volume still counts as real demand.
 
 All show an $81.90 top payout in the 775 MCP. Sources are listed on each page.
 
-## 4. Guides (Build 5)
-1. Who pays for a sewer or water line in Colorado Springs?
-2. The 45-day water leak repair notice explained
-3. Should you get a sewer scope before buying an older home?
+## 4. Guides (Build 5 ✅)
+| Page | Target keyword (Semrush US, Dec 2026) | Supports |
+|---|---|---|
+| /blog/who-is-responsible-for-sewer-line/ | who is responsible for sewer line under street, 260/mo, KD 3 (group 780/mo) | Sewer line replacement |
+| /blog/water-line-leak-notice/ | water line leak notice, no data | Water line repair |
+| /blog/sewer-scope-before-buying-a-house/ | sewer scope inspection before buying a house, 30/mo | Sewer scope |
+| /glossary/ | 66 terms | All pages |
+
+Competitor lengths (est.): redfin.com sewer scope guide ~1,500 words; raleighnc.gov pipe responsibility page ~300-350 words.
 
 ## 5. Competitor benchmark (home)
 | Page | Words (est.) | Gap covered here |
@@ -86,6 +91,11 @@ Longer than the 1,000-1,500 target because the strongest competitor runs about 1
 | Old clay, cast iron and asbestos pipe often fails after 50-75 years; trees 5 ft away | Westside Pioneer, 2011 (older source; recheck) |
 | Swelling soil is the state's most significant geologic hazard | Colorado Geological Survey |
 | Public lines marked within 3 business days | Colorado 811 |
+| Leak notice is posted at the property and mailed; it counts when posted or received; disputes go through the Utilities tariffs | City Code 12.4.417, 12.4.418 |
+| Emergency Repair Program: sewer lifetime grant limit $7,500; owner-occupied, income limits, not in a floodplain | City of Colorado Springs (undated page; recheck) |
+| Seller's disclosure asks the date the sewer line was last scoped and about past backups; form mandatory since January 1, 2026 | Colorado Real Estate Commission |
+| Contract ends without a written settlement by the resolution deadline, unless the buyer withdraws the objection | Colorado Real Estate Commission, Inspection Objection Notice |
+| Scope standards: report offsets over 1/4 inch and standing water over 1 inch; marking and cost estimates not required | InterNACHI |
 
 ## 7. Word targets
 Home 1,200-1,800 · Services 1,000-1,500 or above the strongest competitor · Locations 800-1,200 · Guides 1,000-2,000

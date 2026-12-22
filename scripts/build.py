@@ -35,12 +35,12 @@ SITE = {
     "updated_human": "December 22, 2026",
 }
 
-# Navigation. Services, Locations and Guides are added once those hubs exist,
-# so no link ever points at a missing page.
+# Navigation. Home is hidden on phones (the logo links home) so the menu fits one row.
 NAV = [
     ("/", "Home"),
     ("/services/", "Services"),
     ("/locations/", "Locations"),
+    ("/blog/", "Guides"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
 ]
@@ -109,20 +109,23 @@ def glossary_link(html, limit=4):
     """Link the first mention of up to `limit` glossary terms inside <p> text (not in links or headings)."""
     if not GLOSSARY:
         return html
-    terms = sorted(GLOSSARY, key=lambda g: -len(g["term"]))
+    terms = sorted([g for g in GLOSSARY if not g.get("nolink")], key=lambda g: -len(g["term"]))
     done = len(re.findall(r'href="/glossary/#', html))
     used = set()
     parts = re.split(r"(<[^>]+>)", html)
     in_p = in_a = 0
+    skip_box = False  # no glossary links inside call-to-action boxes
     for i, part in enumerate(parts):
         if part.startswith("<"):
             tag = part.lower()
-            if tag.startswith("<p"): in_p += 1
-            elif tag.startswith("</p"): in_p -= 1
+            if tag.startswith('<div class="cta-box"'): skip_box = True
+            elif tag.startswith("</div"): skip_box = False
+            if re.match(r"<p[\s>]", tag): in_p += 1
+            elif tag == "</p>": in_p -= 1
             elif tag.startswith("<a "): in_a += 1
             elif tag.startswith("</a"): in_a -= 1
             continue
-        if not in_p or in_a or done >= limit:
+        if not in_p or in_a or skip_box or done >= limit:
             continue
         for g in terms:
             if done >= limit:
@@ -141,6 +144,8 @@ def glossary_link(html, limit=4):
 FOOTER_LINKS = [
     ("/services/", "Services"),
     ("/locations/", "Locations"),
+    ("/blog/", "Guides"),
+    ("/glossary/", "Glossary"),
     ("/about/", "About"),
     ("/contact/", "Contact"),
     ("/disclaimer/", "Disclaimer"),
@@ -436,7 +441,6 @@ def render(meta, body):
                   f'See the <a href="/editorial-policy/">editorial policy</a> and <a href="/disclaimer/">disclaimer</a>.</p></div>')
         body = head + body.replace("{{AUTHOR}}", author)
         body = body.replace("{{RELATED_POSTS}}", post_cards(pm.get("related", [])))
-        body = glossary_link(body)
     if meta.get("faq"):
         graph.append({
             "@type": "FAQPage",
@@ -449,6 +453,9 @@ def render(meta, body):
         })
         faq_html = "".join(f"<details><summary>{q}</summary><p>{expand(a)}</p></details>" for q, a in meta["faq"])
         body = body.replace("{{FAQ}}", f'<div class="faq">{faq_html}</div>')
+    # Glossary links go on guides, service pages and town pages.
+    if meta.get("post") or meta.get("service") or meta.get("place"):
+        body = glossary_link(body)
     schema = json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=1, ensure_ascii=False)
 
     robots = meta.get("robots", "index,follow")

@@ -1,6 +1,6 @@
 # STATUS: Springs Line Pros (sewerlinerepaircoloradosprings.us)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 4 complete · **Repo:** github.com/anjam775/SewerLineColoradoSpringsCO
+**Last updated:** 2026-12-22 · **Current build:** Build 5 complete · **Repo:** github.com/anjam775/SewerLineColoradoSpringsCO
 
 Updated after every step and build. Every step is also logged in `RECORD_REGISTER.md`.
 
@@ -30,29 +30,26 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 | 2 | Services hub + 5 service pages | Done 2026-12-22 |
 | 3 | 4 more service pages | Done 2026-12-22 |
 | 4 | Locations hub + 5 location pages | Done 2026-12-22 |
-| 5 | Blog hub + 3 guides, glossary | **Next** |
-| 6 | Launch | Planned |
+| 5 | Guides hub + 3 guides, glossary | Done 2026-12-22 |
+| 6 | Launch | **Next** |
 
-## Previous step: Build 3 (done)
-- Sewer line cleaning, sewer leak detection, collapsed sewer line, emergency sewer backup. All 9 service pages built
+## Previous step: Build 4 (done)
+- Locations hub and 5 town pages: Fountain, Security-Widefield, Manitou Springs, Monument, Woodland Park
 
-## Current step: Build 4 (done)
-- Locations hub `/locations/`, "Locations" added to the menu and footer
-- 5 town pages: Fountain, Security-Widefield, Manitou Springs, Monument, Woodland Park (about 1,170 to 1,290 words each, FAQ and sources included)
-- Each page names the town's own water and sewer providers. Colorado Springs rules are not applied outside the city
-- Uniqueness: 80 to 82 percent against the other town pages (target 60 or more)
-- Colorado Springs leak rule re-checked on the live city code: Section 12.4.409 is correct
-- Audit: 0 issues on 25 pages. No console errors or sideways page scroll at 360, 768 and 1280 px
+## Current step: Build 5 (done)
+- Guides hub `/blog/`, "Guides" in the menu and footer, "Glossary" in the footer. On phones "Home" is hidden so the menu fits one row (the logo links home)
+- 3 guides, about 1,610 to 1,700 words each: who is responsible for the sewer line, the water line leak notice, a sewer scope before buying a house
+- Glossary with 66 terms. Terms link automatically from guides, service pages and town pages (up to 4 per page)
+- "Helpful guides" cards on all 9 service pages; the guides are also linked in the text of the home page and 4 service pages
+- Audit: 0 issues on 30 pages (29 sitemap URLs). No console errors or sideways page scroll at 360, 768 and 1280 px. Reading grade about 4.5 to 5.5
+- Known gap: the blog criteria ask for 3 to 6 links to other guides per post. Only 3 guides exist, so each links to the other 2 plus the glossary. Fix when more guides are added
 
-## Next step: Build 5 (blog hub, 3 guides, glossary)
-1. Blog hub `/blog/` and "Guides" in the menu
-2. Who pays for a sewer or water line in Colorado Springs?
-3. The 45-day water leak repair notice explained
-4. Should you get a sewer scope before buying an older home?
-5. Glossary with 50+ terms, linked from service and location pages
-
-## Coming after that
-- Build 6: launch (domain, phone, Cloudflare, Resend, Search Console, Bing, analytics)
+## Next step: Build 6 (launch)
+1. Owner: register the domain and send the LeadSmart number and form inbox details (list below)
+2. Swap the phone number in `scripts/build.py`, rebuild, audit
+3. Connect the repo to Cloudflare Pages, add the domain and the Resend settings, test the form with a real send
+4. Search Console, Bing Webmaster Tools and analytics; submit the sitemap
+5. Work through "To recheck before launch"
 
 ## Needed from the owner
 - [ ] Register the domain at Spaceship
@@ -63,6 +60,8 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 ## To recheck before launch
 - [ ] Call or email each town's provider to confirm sewer permit and ownership rules, above all Manitou Springs (sewer side not found online) and Triview
 - [ ] Utilities water standards: look for an edition newer than 2023
+- [ ] City Emergency Repair Program: confirm the $7,500 sewer limit and that funding is open (Brothers Redevelopment). The city page has no date
+- [ ] Leak notice guide: ask Utilities whether it grants extensions and how it counts weekends
 - [ ] Woodland Park engineering specifications: confirm the 2011 edition is still current
 
 ## Parked until real data exists
