@@ -52,3 +52,4 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible,.form :focus-visible{ou
 @media(max-width:760px){.lines{grid-template-columns:1fr}}
 .card.water{border-top-color:var(--water)}.narrow>*+h2{margin-top:38px}
 .hero-sewer{border-bottom:9px solid var(--sewer)}.hero-water{border-bottom:9px solid var(--water)}
+@media(max-width:600px){table{min-width:0;font-size:14px;line-height:1.45}th,td{padding:8px;overflow-wrap:break-word}}

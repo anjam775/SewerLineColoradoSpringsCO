@@ -1,6 +1,6 @@
 # STATUS: Springs Line Pros (sewerlinerepaircoloradosprings.us)
 
-**Last updated:** 2026-12-22 · **Current build:** Build 2 complete · **Repo:** github.com/anjam775/SewerLineColoradoSpringsCO
+**Last updated:** 2026-12-22 · **Current build:** Build 3 complete · **Repo:** github.com/anjam775/SewerLineColoradoSpringsCO
 
 Updated after every step and build. Every step is also logged in `RECORD_REGISTER.md`.
 
@@ -28,28 +28,30 @@ Updated after every step and build. Every step is also logged in `RECORD_REGISTE
 | 0 | Niche check, keyword plan, name check | Done 2026-12-22 |
 | 1 | Home, trust and legal pages, build system, records | Done 2026-12-22 |
 | 2 | Services hub + 5 service pages | Done 2026-12-22 |
-| 3 | 4 more service pages | **Next** |
-| 4 | Locations hub + 5 location pages | Planned |
+| 3 | 4 more service pages | Done 2026-12-22 |
+| 4 | Locations hub + 5 location pages | **Next** |
 | 5 | Blog hub + 3 guides, glossary | Planned |
 | 6 | Launch | Planned |
 
-## Previous step: Build 1 (done)
-- Home, About, Contact, legal pages, 404, build system and records
+## Previous step: Build 2 (done)
+- Services hub, sewer scope, sewer line replacement, trenchless repair, water line repair, water line replacement
 
-## Current step: Build 2 (done)
-- Services hub `/services/`, "Services" added to the menu and footer
-- 5 service pages: sewer scope (1,551 words), sewer line replacement (1,694), trenchless sewer repair (1,644), water line repair (1,627), water line replacement (1,513). Counts include FAQ and sources
-- Home page now links to all 5. Correction: the water leak rule is City Code 12.4.409, and it also asks owners to report a leak within 24 hours. Tree distance updated to the 2026 standard (15 feet)
-- Audit: 0 issues on 15 pages. No console errors or sideways page scroll at 360, 768 and 1280 px
+## Current step: Build 3 (done)
+- 4 service pages: sewer line cleaning (1,555 words), sewer leak detection (1,582), collapsed sewer line (about 1,590), emergency sewer backup (1,592). Counts include FAQ and sources
+- All 9 planned service pages are now live in the repo and linked from the home page and services hub
+- Phone fix for the whole site: tables now fit a 360 px screen with no hidden columns
+- Audit: 0 issues on 19 pages. No console errors or sideways page scroll at 360, 768 and 1280 px
 
-## Next step: Build 3 (4 more service pages)
-1. Sewer line cleaning and root removal (110/mo, KD 16; group ~410)
-2. Sewer line leak detection (90/mo, KD 5)
-3. Collapsed sewer line repair (40/mo, KD 0)
-4. Emergency sewer backup (20/mo)
+## Next step: Build 4 (locations hub + 5 location pages)
+1. For each town, find the water and sanitation provider, who owns which part of the line, permits and leak deadlines
+2. Locations hub `/locations/` and "Locations" in the menu
+3. Fountain
+4. Security-Widefield
+5. Manitou Springs
+6. Monument
+7. Woodland Park
 
 ## Coming after that
-- Build 4: locations hub and 5 location pages (check each town's own water and sanitation provider first)
 - Build 5: blog hub, 3 guides, glossary
 - Build 6: launch (domain, phone, Cloudflare, Resend, Search Console, Bing, analytics)
 
