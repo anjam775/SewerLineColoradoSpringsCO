@@ -9,7 +9,7 @@ Data: Semrush US database, Dec 22 2026. Payouts: Helpful-tortoise 775 MCP, top p
 | URL | Primary keyword (vol / KD) | Group/mo | Build |
 |---|---|---|---|
 | / | sewer line repair colorado springs (210 / 11) | ~700 | 1 ✅ |
-| /services/ | sewer services colorado springs (to validate) | - | 2 |
+| /services/ | sewer services colorado springs (to validate) | - | 2 ✅ |
 | /services/sewer-camera-inspection/ | sewer scope colorado springs (110 / 9) | ~800 | 2 ✅ |
 | /services/sewer-line-replacement/ | sewer line replacement colorado springs (140 / 4) | ~370 | 2 ✅ |
 | /services/trenchless-sewer-repair/ | trenchless sewer repair colorado springs (50 / n/a) | ~250 | 2 ✅ |
