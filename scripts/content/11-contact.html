@@ -1,0 +1,53 @@
+<!--META
+{"path": "/contact/", "priority": "0.6", "pageType": "ContactPage", "crumbs": [["/contact/", "Contact"]],
+ "title": "Contact Springs Line Pros | Call {{PHONE}}",
+ "description": "Call {{PHONE}} to be connected with a local sewer or water line provider in Colorado Springs, CO, or send a request with the form."}
+-->
+<section class="section">
+  <div class="wrap legal">
+    <h1>Contact {{BRAND}}</h1>
+    <p>For a backup or an active leak, calling is the quickest way to reach a local sewer and water line provider.</p>
+    {{CALL_BUTTON}}
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap two-col">
+    <div>
+      <h2>Helpful to know before you call</h2>
+      <ul class="checks">
+        <li>Your ZIP code and the rough age of the building</li>
+        <li>Which drains are slow, or where water is showing</li>
+        <li>Whether Utilities has checked its side yet</li>
+        <li>Where the cleanout is, if you have one</li>
+        <li>The date on any leak notice you received</li>
+        <li>Any past camera video or repair paperwork</li>
+      </ul>
+      <p>If you smell gas or a line was hit while digging, leave the area and call 911 first.</p>
+      <p class="note">{{BRAND}} is a referral service. Calls may be connected to independent, participating local providers and may be recorded for quality and training.</p>
+    </div>
+    <div>
+      <h2>Send a request</h2>
+      <p>The form suits sewer scopes, replacement estimates and other jobs that can wait. A local provider may follow up.</p>
+      <form id="lead-form" class="form" method="post" action="/api/lead">
+        <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div><label for="f-zip">ZIP code</label><input id="f-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" required></div>
+        <div><label for="f-issue">What do you need?</label>
+          <select id="f-issue" name="issue">
+            <option>Sewer line repair</option>
+            <option>Sewer line replacement</option>
+            <option>Sewer scope or camera inspection</option>
+            <option>Sewer cleaning or roots</option>
+            <option>Water line leak</option>
+            <option>Water line replacement</option>
+            <option>Not sure</option>
+          </select></div>
+        <div><label for="f-msg">Details</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <p class="note">By sending this form you agree that {{BRAND}} may share your details with an independent local provider so it can contact you about your request. See the <a href="/privacy-policy/">privacy policy</a>.</p>
+        <button class="btn btn-call" type="submit">Send request</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
